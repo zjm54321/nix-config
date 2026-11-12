@@ -1,10 +1,7 @@
 let
-  gemini = {
-    id = "google/gemini-4-argon";
-    variant = "high";
-  };
-  sonnet = {
-    id = "anthropic/claude-sonnet-5-5";
+  # brainstorm/scribe specialists pin one model each: no fallback chain.
+  opus = {
+    id = "anthropic/claude-opus-5-5";
     variant = "high";
   };
   luna = {
@@ -96,10 +93,8 @@ in
 
       ideator = {
         description = "发散：从多个角度产出候选想法，写清怎么起作用和前提；不评判、不调研";
-        model = [
-          gemini
-          sonnet
-        ];
+        # google/gemini-4-argon is not usable on this account.
+        model = [ opus ];
         permission = offlinePermission;
         mcps = [ ];
         skills = [ ];
@@ -107,10 +102,7 @@ in
 
       scout = {
         description = "调研：查先例、数据、论文和产品，交带链接的支持和反对证据；不下结论";
-        model = [
-          luna
-          gemini
-        ];
+        model = [ luna ];
         permission = researchPermission;
         mcps = [
           "context7"
@@ -126,7 +118,6 @@ in
             id = "openai/gpt-6-astra";
             variant = "max";
           }
-          gemini
         ];
         permission = offlinePermission;
         mcps = [ ];
@@ -135,10 +126,7 @@ in
 
       doc-researcher = {
         description = "资料：收集带来源的事实、数字和引文清单，标出缺口；不写正文";
-        model = [
-          luna
-          gemini
-        ];
+        model = [ luna ];
         permission = researchPermission;
         mcps = [
           "context7"
@@ -149,13 +137,7 @@ in
 
       drafter = {
         description = "执笔：按大纲和资料写中英文稿，标出缺证据处，中文去 AI 味";
-        model = [
-          {
-            id = "anthropic/claude-opus-5-5";
-            variant = "high";
-          }
-          sonnet
-        ];
+        model = [ opus ];
         permission = offlinePermission // {
           edit = "allow";
         };
@@ -175,7 +157,6 @@ in
             id = "openai/gpt-6-astra";
             variant = "high";
           }
-          gemini
         ];
         permission = researchPermission;
         mcps = [ "context7" ];
@@ -189,7 +170,6 @@ in
             id = "openai/gpt-6.1-sol";
             variant = "high";
           }
-          sonnet
         ];
         permission = offlinePermission // {
           edit = "allow";
