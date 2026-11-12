@@ -28,6 +28,7 @@ let
     "doc-researcher"
     "drafter"
     "fact-checker"
+    "stylist"
     "typesetter"
   ];
 in
@@ -76,6 +77,7 @@ in
           "doc-researcher"
           "drafter"
           "fact-checker"
+          "stylist"
           "typesetter"
         ];
         inheritModelFrom = "orchestrator";
@@ -161,6 +163,17 @@ in
         permission = researchPermission;
         mcps = [ "context7" ];
         skills = [ ];
+      };
+
+      stylist = {
+        description = "样式：定配色、字体、版式和配图，出视觉方案并复审渲染页面；不改内容、不编译";
+        model = [ opus ];
+        # Reads rendered pages and writes the design spec; typesetter owns the toolchain.
+        permission = offlinePermission // {
+          edit = "allow";
+        };
+        mcps = [ ];
+        skills = [ "image-generation" ];
       };
 
       typesetter = {
