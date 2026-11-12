@@ -7,10 +7,11 @@ let
     filter.maxDepth = 1;
   };
 
-  shuorenhuaSkill = pkgs.runCommand "shuorenhua-v2.6.0" { } ''
+  # v2.6.1 起规则文件位于 skills/shuorenhua/ 下。
+  shuorenhuaSkill = pkgs.runCommand "shuorenhua-v2.7.0" { } ''
     mkdir -p "$out"
-    cp "${inputs.shuorenhua}/SKILL.md" "$out/SKILL.md"
-    cp -r "${inputs.shuorenhua}/references" "$out/references"
+    cp "${inputs.shuorenhua}/skills/shuorenhua/SKILL.md" "$out/SKILL.md"
+    cp -r "${inputs.shuorenhua}/skills/shuorenhua/references" "$out/references"
     cp "${inputs.shuorenhua}/LICENSE" "$out/LICENSE"
   '';
 

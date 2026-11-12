@@ -615,16 +615,16 @@
     "shuorenhua": {
       "flake": false,
       "locked": {
-        "lastModified": 1792132379,
-        "narHash": "sha256-8f6HjQNsAvQOn6Wr5pMhwEO09tuoeSNK37jVetnCNkI=",
+        "lastModified": 1794310996,
+        "narHash": "sha256-PKXDgTcCJxm0L1FI/CzcWjT57lKcRen1G5BF+6h4whA=",
         "owner": "MrGeDiao",
         "repo": "shuorenhua",
-        "rev": "6c4b9353b87185c26e684c4525be1af47f82fee9",
+        "rev": "39809cea2d8c006ff590ae7168ba0e9ed4565143",
         "type": "github"
       },
       "original": {
         "owner": "MrGeDiao",
-        "ref": "v2.6.0",
+        "ref": "v2.7.0",
         "repo": "shuorenhua",
         "type": "github"
       }

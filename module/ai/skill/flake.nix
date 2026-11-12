@@ -43,7 +43,7 @@
     };
 
     shuorenhua = {
-      url = "github:MrGeDiao/shuorenhua/v2.6.0";
+      url = "github:MrGeDiao/shuorenhua/v2.7.0";
       flake = false;
     };
   };
