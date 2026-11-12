@@ -48,7 +48,7 @@ in
     package = codexWithEehub;
     enableMcpIntegration = true;
     settings = {
-      model = "gpt-5.6-sol";
+      model = "gpt-6.1-sol";
       model_provider = "eehub";
       model_reasoning_effort = "xhigh";
       model_providers.eehub = {
