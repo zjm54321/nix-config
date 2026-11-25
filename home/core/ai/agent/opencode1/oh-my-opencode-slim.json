@@ -3,7 +3,7 @@
   "disabled_agents": ["observer"],
   "agents": {
     "secretary": {
-      "model": "google/gemini-3.8-flash",
+      "model": "google/gemini-4-hydrogen",
       "temperature": 0.3,
       "skills": ["shuorenhua", "output-presentation"],
       "permission": {
