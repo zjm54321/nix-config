@@ -134,7 +134,7 @@
         "baseURL": "{env:EEHUB_API_URL}",
         "apiKey": "{env:EEHUB_API_KEY}"
       },
-      "whitelist": ["gemini-3.1-pro-preview", "gemini-3.8-flash", "gemini-4-argon", "gemini-3.1-flash-image"],
+      "whitelist": ["gemini-3.1-pro-preview", "gemini-3.8-flash", "gemini-4-argon", "gemini-4-hydrogen", "gemini-3.1-flash-image"],
       "models": {
         "gemini-3.1-flash-image": {
           "type": "image",
