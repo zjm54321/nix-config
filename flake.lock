@@ -5,11 +5,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1794456227,
-        "narHash": "sha256-qu7S1arVl+Q6H/yZhJ2VdeDY/kBxY8mK8m6U49M0alk=",
+        "lastModified": 1795905462,
+        "narHash": "sha256-oclABsy5ng/iVA4OHtdxQVVN2ooVNBniWINnybJDJd4=",
         "owner": "Kyure-A",
         "repo": "agent-skills-nix",
-        "rev": "93a02cb60eda167de8c5baa085e4a2bcfc71b885",
+        "rev": "6286dc27cb0dc3eb8eb3eea50d750efd54bdfc07",
         "type": "github"
       },
       "original": {
@@ -220,11 +220,11 @@
     "hero-anti-overdefense": {
       "flake": false,
       "locked": {
-        "lastModified": 1795005802,
-        "narHash": "sha256-/reMsfrrjKruDGn79oH8Eum8KwTS/Bd/EAsyyq7F+jM=",
+        "lastModified": 1796122443,
+        "narHash": "sha256-F3MRGrab5i2Ky6mqaX2vk8KKEbxx3rzs1ILU8H3bG94=",
         "owner": "wanshuiyin",
         "repo": "HERO-Anti-OverDefense",
-        "rev": "778582680e29a1b8827ec3a2ff2dc128dceb8830",
+        "rev": "f15d9e074e59fe764fec6489c9aa1d6574831a75",
         "type": "github"
       },
       "original": {
@@ -240,11 +240,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795748630,
-        "narHash": "sha256-J1iQ1QMnkFwZFXnlPt2t3Qx7TsGjw08/0L3QMqNt+Wg=",
+        "lastModified": 1796066311,
+        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "54f903fdaaf5d5720ed36706fe75332af69eb793",
+        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
         "type": "github"
       },
       "original": {
@@ -353,11 +353,11 @@
     "mattpocock-skills_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1795608503,
-        "narHash": "sha256-kM/OK6+kbTHzlN5d6wjL9hM80lolcSCoO8A1oRvEJEU=",
+        "lastModified": 1796078521,
+        "narHash": "sha256-iN7Ynrt9tr+unpt0f1/hgc09jt/Ob0TnVFA+NRUkIKY=",
         "owner": "mattpocock",
         "repo": "skills",
-        "rev": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+        "rev": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
         "type": "github"
       },
       "original": {
@@ -423,11 +423,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "type": "github"
       },
       "original": {
@@ -477,11 +477,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795780424,
-        "narHash": "sha256-9mEAA1PCzXOhNdOMbzYUd8Z6zz+mcGXyaKCwei9oElU=",
+        "lastModified": 1796129494,
+        "narHash": "sha256-NFUL+0fQyJ4ke6OcWw2GSAD/REtjvh17+8c1tjhoiBk=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "5f5247cdbda1910d53a5f1ef2c8bf1fa9d321fb6",
+        "rev": "5838350b439e2491ff09dc0cb3411696a9c18d25",
         "type": "github"
       },
       "original": {
@@ -493,11 +493,11 @@
     "oh-my-opencode-slim": {
       "flake": false,
       "locked": {
-        "lastModified": 1795681109,
-        "narHash": "sha256-LWtLiZE7zlCKie7CN6GL7Gn5qQDD+11Mjr/09RUsBKE=",
+        "lastModified": 1795941541,
+        "narHash": "sha256-CRjNOriVrzQQ8smx42zubOF72TwhtGA8rATgKENAC3g=",
         "owner": "alvinunreal",
         "repo": "oh-my-opencode-slim",
-        "rev": "22751840b97c9f5d4d4d90530a0d332a2a42088a",
+        "rev": "d78adcea1dc42b62288d13390fedcd53cfc49309",
         "type": "github"
       },
       "original": {
@@ -703,11 +703,11 @@
     "ui-ux-pro-max-skill_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1795763261,
-        "narHash": "sha256-vF+YiMlUKS2+tPfMdwZrvhKUgw+5CRjI4msVVNggPtA=",
+        "lastModified": 1796130563,
+        "narHash": "sha256-EUERMMGPAreQSGFX992N5GHhufuJ9vhEIv4rew6lo+0=",
         "owner": "nextlevelbuilder",
         "repo": "ui-ux-pro-max-skill",
-        "rev": "11ca2b3bdd555649f278ee348c32a9302b24dcf1",
+        "rev": "b9f48bb1bfda323a5fc64a9f0fdcb9870183be88",
         "type": "github"
       },
       "original": {
