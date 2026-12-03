@@ -574,16 +574,16 @@
       "locked": {
         "lastModified": 1796279726,
         "narHash": "sha256-TcTY+EuRij9hJQvLcrYA3USVkAWV9btnbJhUniV3sv0=",
-        "ref": "main",
+        "owner": "zjm54321",
+        "repo": "opencode-qol",
         "rev": "f7336d1ce468b6b53a03b3bafd9be3e404ef50c7",
-        "revCount": 76,
-        "type": "git",
-        "url": "file:///home/ming/opencode-qol"
+        "type": "github"
       },
       "original": {
-        "ref": "main",
-        "type": "git",
-        "url": "file:///home/ming/opencode-qol"
+        "owner": "zjm54321",
+        "ref": "v2.4.4-qol.1",
+        "repo": "opencode-qol",
+        "type": "github"
       }
     },
     "root": {
