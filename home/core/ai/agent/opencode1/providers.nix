@@ -5,9 +5,9 @@
       apiKey = "{env:EEHUB_API_KEY}";
     };
     whitelist = [
-      "gpt-6-astra"
       "gpt-6-luna"
-      "gpt-6.1-sol"
+      "gpt-6.2-astra"
+      "gpt-6.2-sol"
       "gpt-5.6-sol"
     ];
   };
@@ -41,8 +41,6 @@
       apiKey = "{env:EEHUB_API_KEY}";
     };
     whitelist = [
-      "gemini-3.1-pro-preview"
-      "gemini-4-argon"
       "gemini-4-hydrogen"
       "gemini-4-neon"
       "gemini-4-carbon"
