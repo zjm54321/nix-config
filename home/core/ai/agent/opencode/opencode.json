@@ -24,40 +24,6 @@
         "gpt-image-2.5-sunburst"
       ],
       "models": {
-        "gpt-6.2-astra": {
-          "name": "GPT-6.2 Astra",
-          "package": "@opencode/ai/providers/openai/responses",
-          "capabilities": {
-            "tools": true,
-            "input": ["text", "image"],
-            "output": ["text"],
-            "reasoning": {
-              "supported": true
-            }
-          },
-          "limit": {
-            "context": 1050000,
-            "input": 922000,
-            "output": 128000
-          }
-        },
-        "gpt-6.2-sol": {
-          "name": "GPT-6.2 Sol",
-          "package": "@opencode/ai/providers/openai/responses",
-          "capabilities": {
-            "tools": true,
-            "input": ["text", "image"],
-            "output": ["text"],
-            "reasoning": {
-              "supported": true
-            }
-          },
-          "limit": {
-            "context": 1050000,
-            "input": 922000,
-            "output": 128000
-          }
-        },
         "gpt-image-2.5-flare": {
           "type": "image",
           "capabilities": {
@@ -134,8 +100,78 @@
         "baseURL": "{env:EEHUB_API_URL}",
         "apiKey": "{env:EEHUB_API_KEY}"
       },
-      "whitelist": ["gemini-3.1-pro-preview", "gemini-4-argon", "gemini-4-hydrogen", "gemini-4-neon", "gemini-4-carbon", "gemini-3.1-flash-image"],
+      "whitelist": ["gemini-3.1-pro-preview", "gemini-4-argon", "gemini-4-hydrogen", "gemini-4-neon", "gemini-4-neon-cc-format", "gemini-4-carbon", "gemini-3.1-flash-image"],
       "models": {
+        "gemini-4-neon-cc-format": {
+          "modelID": "gemini-4-neon-cc-format",
+          "type": "chat",
+          "name": "Gemini 4 Neon CC Format",
+          "family": "gemini",
+          "package": "@opencode/ai/providers/anthropic",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image", "video", "audio", "pdf"],
+            "output": ["text"],
+            "temperature": true
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 65536
+          },
+          "cost": [
+            {
+              "input": 3,
+              "output": 15,
+              "cache": {
+                "read": 0.15,
+                "write": 0
+              }
+            }
+          ],
+          "releaseDate": "2026-11-18",
+          "variants": [
+            {
+              "id": "low",
+              "settings": {
+                "thinking": {
+                  "type": "adaptive",
+                  "display": "summarized"
+                },
+                "effort": "low"
+              }
+            },
+            {
+              "id": "medium",
+              "settings": {
+                "thinking": {
+                  "type": "adaptive",
+                  "display": "summarized"
+                },
+                "effort": "medium"
+              }
+            },
+            {
+              "id": "high",
+              "settings": {
+                "thinking": {
+                  "type": "adaptive",
+                  "display": "summarized"
+                },
+                "effort": "high"
+              }
+            },
+            {
+              "id": "xhigh",
+              "settings": {
+                "thinking": {
+                  "type": "adaptive",
+                  "display": "summarized"
+                },
+                "effort": "xhigh"
+              }
+            }
+          ]
+        },
         "gemini-3.1-flash-image": {
           "type": "image",
           "capabilities": {

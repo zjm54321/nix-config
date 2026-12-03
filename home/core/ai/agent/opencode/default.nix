@@ -6,7 +6,6 @@
 {
   imports = [
     inputs.opencode-qol.homeManagerModules.default
-    ./agents.nix
   ];
 
   programs.opencode-qol = {
