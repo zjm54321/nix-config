@@ -21,12 +21,57 @@
       "whitelist": [
         "gpt-6-luna",
         "gpt-6.1-terra",
-        "gpt-6.2-astra",
         "gpt-6.2-sol",
+        "gpt-6.3-astra",
         "gpt-image-2.5-flare",
         "gpt-image-2.5-sunburst"
       ],
       "models": {
+        "gpt-6.3-astra": {
+          "modelID": "gpt-6.3-astra",
+          "type": "chat",
+          "name": "GPT-6.3 Astra",
+          "family": "gpt-astra",
+          "package": "@opencode/ai/providers/openai/responses",
+          "releaseDate": "2026-12-11",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image", "pdf", "audio"],
+            "output": ["text"],
+            "temperature": false,
+            "reasoning": {
+              "supported": true,
+              "effort": ["low", "medium", "high", "xhigh", "max"]
+            }
+          },
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "cost": [
+            {
+              "input": 8,
+              "output": 40,
+              "cache": {
+                "read": 0.4,
+                "write": 10
+              }
+            },
+            {
+              "tier": {
+                "type": "context",
+                "size": 272000
+              },
+              "input": 16,
+              "output": 60,
+              "cache": {
+                "read": 0.8,
+                "write": 20
+              }
+            }
+          ]
+        },
         "gpt-image-2.5-flare": {
           "type": "image",
           "capabilities": {
@@ -99,6 +144,7 @@
       ]
     },
     "google": {
+      "package": "@opencode/ai/providers/google",
       "settings": {
         "baseURL": "{env:EEHUB_API_URL}",
         "apiKey": "{env:EEHUB_API_KEY}"

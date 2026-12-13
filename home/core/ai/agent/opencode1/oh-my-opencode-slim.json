@@ -44,14 +44,14 @@
         "mcps": ["*", "!context7"]
       },
       "oracle": {
-        "model": "openai/gpt-6.2-astra",
+        "model": "openai/gpt-6.3-astra",
         "variant": "max",
         "skills": ["web-perf"],
         "mcps": ["codegraph", "chrome-devtools"]
       },
       "council": {
         "model": [
-          { "id": "openai/gpt-6.2-astra", "variant": "max" }
+          { "id": "openai/gpt-6.3-astra", "variant": "max" }
         ],
         "skills": ["!shuorenhua"]
       },
@@ -94,13 +94,13 @@
         "mcps": ["*", "!context7"]
       },
       "oracle": {
-        "model": "openai/gpt-6.2-astra",
+        "model": "openai/gpt-6.3-astra",
         "variant": "max",
         "skills": ["web-perf"],
         "mcps": ["codegraph", "chrome-devtools"]
       },
       "council": {
-        "model": "openai/gpt-6.2-astra",
+        "model": "openai/gpt-6.3-astra",
         "variant": "max",
         "skills": ["!shuorenhua"]
       },
@@ -132,7 +132,7 @@
   "council": {
     "presets": {
       "default": {
-        "alpha": { "model": "openai/gpt-6.2-astra", "variant": "max" },
+        "alpha": { "model": "openai/gpt-6.3-astra", "variant": "max" },
         "beta": { "model": "anthropic/claude-opus-5-5" },
         "gamma": { "model": "google/gemini-4-neon", "variant": "high" }
       }
