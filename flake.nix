@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     # The integrated package owns plugins, skills and MCP defaults.
-    opencode-qol.url = "github:zjm54321/opencode-qol/v2.5.1-qol.2";
+    opencode-qol.url = "github:zjm54321/opencode-qol/v2.6.7-qol.2";
 
     nixos-wsl = {
       url = "github:nix-community/NixOS-WSL/main";
