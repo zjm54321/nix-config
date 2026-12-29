@@ -572,16 +572,16 @@
         "wshobson-agents": "wshobson-agents"
       },
       "locked": {
-        "lastModified": 1798076389,
-        "narHash": "sha256-gSRp/pTC0WpOUGGWfxUS+/4pTlYZrgmrcd/ohoFBJpM=",
+        "lastModified": 1798567408,
+        "narHash": "sha256-8GloWdAf3WVxcKukjXbC3fjjm5/9lKK+uwLPnwwoDQo=",
         "owner": "zjm54321",
         "repo": "opencode-qol",
-        "rev": "3fffb7929dea4f59155f727eb60c4b714db9aec9",
+        "rev": "e70c6b7002ce1558c941cf4251dcc35e922d5784",
         "type": "github"
       },
       "original": {
         "owner": "zjm54321",
-        "ref": "v2.6.7-qol.3",
+        "ref": "v2.6.7-qol.4",
         "repo": "opencode-qol",
         "type": "github"
       }
