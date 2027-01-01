@@ -1,6 +1,6 @@
 {
   "disabled_providers": ["opencode"],
-  "enabled_providers": ["anthropic", "google", "openai", "openrouter"],
+  "enabled_providers": ["anthropic", "google", "openai", "openrouter", "pirten-openai", "pirten-gemini"],
   "agents": {
     "title": {
       "model": "openai/gpt-6-luna"
