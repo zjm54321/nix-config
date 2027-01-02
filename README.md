@@ -33,6 +33,10 @@ just system-update
 
 These recipes use `path:.`, which includes uncommitted and newly created files.
 
+Packages follow `nixos-unstable` and Home Manager `master` through `flake.lock`.
+The system and home state versions are compatibility baselines, last reviewed
+for 27.05 on this WSL host. Do not bump them as part of routine input updates.
+
 `just upgrade` aggregates the existing Just recipes in this order:
 `clean -> update -> fmt -> check -> switch -> commit -> push`. A failed step
 stops the remaining recipes, so Git commit and push only run after a successful

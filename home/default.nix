@@ -6,6 +6,6 @@
   home = {
     username = "ming";
     homeDirectory = "/home/ming";
-    stateVersion = "26.05";
+    stateVersion = "27.05";
   };
 }
