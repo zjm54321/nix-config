@@ -2,11 +2,6 @@
   inputs = {
     agent-skills.url = "github:Kyure-A/agent-skills-nix";
 
-    oh-my-opencode-slim = {
-      url = "github:alvinunreal/oh-my-opencode-slim";
-      flake = false;
-    };
-
     mattpocock-skills = {
       url = "github:mattpocock/skills";
       flake = false;
@@ -43,7 +38,7 @@
     };
 
     shuorenhua = {
-      url = "github:MrGeDiao/shuorenhua/v2.7.0";
+      url = "github:MrGeDiao/shuorenhua/v3.0.1";
       flake = false;
     };
   };

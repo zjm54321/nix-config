@@ -179,27 +179,6 @@
         "type": "github"
       }
     },
-    "flake-parts": {
-      "inputs": {
-        "nixpkgs-lib": [
-          "nur",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1733312601,
-        "narHash": "sha256-4pDvzqnegAfRkPwO3wmwBhVi/Sye1mzps0zHWYnP88c=",
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "rev": "205b12d8b7cd4802fbcb8e8ef6a0f1408781a4f9",
-        "type": "github"
-      },
-      "original": {
-        "owner": "hercules-ci",
-        "repo": "flake-parts",
-        "type": "github"
-      }
-    },
     "ghostty-src": {
       "flake": false,
       "locked": {
@@ -214,22 +193,6 @@
         "owner": "ghostty-org",
         "repo": "ghostty",
         "rev": "ab0b9da9e88fcb4b0533a1854e84628f663930af",
-        "type": "github"
-      }
-    },
-    "hero-anti-overdefense": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1798473311,
-        "narHash": "sha256-iCAX9oQU3t8bugguZ7IOGDwoweqN68VifqOVRjanTr0=",
-        "owner": "wanshuiyin",
-        "repo": "HERO-Anti-OverDefense",
-        "rev": "ad3291527c17aa6903f3b650ab4702569159b427",
-        "type": "github"
-      },
-      "original": {
-        "owner": "wanshuiyin",
-        "repo": "HERO-Anti-OverDefense",
         "type": "github"
       }
     },
@@ -469,43 +432,6 @@
         "type": "github"
       }
     },
-    "nur": {
-      "inputs": {
-        "flake-parts": "flake-parts",
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1798868005,
-        "narHash": "sha256-vApNKwcq/spv6KXtraI7+m0QGMC/XhZP6NmG9y82reo=",
-        "owner": "nix-community",
-        "repo": "NUR",
-        "rev": "36323a1a40377fa95a6dcf504f2e3f8b3d9a2178",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-community",
-        "repo": "NUR",
-        "type": "github"
-      }
-    },
-    "oh-my-opencode-slim": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1798792368,
-        "narHash": "sha256-IQ4t+i3NwoOdB6vqx4DiNep4t9ysjWOoZ3iYkQh9C70=",
-        "owner": "alvinunreal",
-        "repo": "oh-my-opencode-slim",
-        "rev": "307fb8ee4e65734ab80455d6672196074b0f3a0e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "alvinunreal",
-        "repo": "oh-my-opencode-slim",
-        "type": "github"
-      }
-    },
     "oh-my-opencode-slim-src": {
       "flake": false,
       "locked": {
@@ -588,12 +514,10 @@
     },
     "root": {
       "inputs": {
-        "hero-anti-overdefense": "hero-anti-overdefense",
         "home-manager": "home-manager",
         "mysecrets": "mysecrets",
         "nixos-wsl": "nixos-wsl",
         "nixpkgs": "nixpkgs",
-        "nur": "nur",
         "opencode-qol": "opencode-qol",
         "skills-catalog": "skills-catalog"
       }
@@ -650,16 +574,16 @@
     "shuorenhua_2": {
       "flake": false,
       "locked": {
-        "lastModified": 1794310996,
-        "narHash": "sha256-PKXDgTcCJxm0L1FI/CzcWjT57lKcRen1G5BF+6h4whA=",
+        "lastModified": 1797921929,
+        "narHash": "sha256-vEvKKBi1MEmDTXzhhNvWLXHpuMtBGI3RhhvU0gq09UY=",
         "owner": "MrGeDiao",
         "repo": "shuorenhua",
-        "rev": "39809cea2d8c006ff590ae7168ba0e9ed4565143",
+        "rev": "74358ec363d0b7272aa3372a42d6ef4a0fe6ebb0",
         "type": "github"
       },
       "original": {
         "owner": "MrGeDiao",
-        "ref": "v2.7.0",
+        "ref": "v3.0.1",
         "repo": "shuorenhua",
         "type": "github"
       }
@@ -672,7 +596,6 @@
         "cloudflare-skills": "cloudflare-skills_2",
         "make-interfaces-feel-better": "make-interfaces-feel-better_2",
         "mattpocock-skills": "mattpocock-skills_2",
-        "oh-my-opencode-slim": "oh-my-opencode-slim",
         "secretary-skills": "secretary-skills_2",
         "shuorenhua": "shuorenhua_2",
         "ui-ux-pro-max-skill": "ui-ux-pro-max-skill_2"

@@ -7,8 +7,7 @@ let
     filter.maxDepth = 1;
   };
 
-  # v2.6.1 起规则文件位于 skills/shuorenhua/ 下。
-  shuorenhuaSkill = pkgs.runCommand "shuorenhua-v2.7.0" { } ''
+  shuorenhuaSkill = pkgs.runCommand "shuorenhua-v3.0.1" { } ''
     mkdir -p "$out"
     cp "${inputs.shuorenhua}/skills/shuorenhua/SKILL.md" "$out/SKILL.md"
     cp -r "${inputs.shuorenhua}/skills/shuorenhua/references" "$out/references"

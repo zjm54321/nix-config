@@ -17,20 +17,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nur = {
-      url = "github:nix-community/NUR";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     skills-catalog.url = "path:./module/ai/skill";
 
     mysecrets = {
       url = "github:zjm54321/secrets";
-      flake = false;
-    };
-
-    hero-anti-overdefense = {
-      url = "github:wanshuiyin/HERO-Anti-OverDefense";
       flake = false;
     };
   };

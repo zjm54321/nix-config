@@ -386,7 +386,7 @@ async function main() {
   process.stdin.once('error', () => { void stop(1); });
   try {
     if (stopping) return;
-    mcp = spawn('npx', ['-y', 'chrome-devtools-mcp@latest', `--browser-url=http://127.0.0.1:${relay.port}`, ALLOWED_MCP_ARGUMENT], {
+    mcp = spawn('npx', ['-y', 'chrome-devtools-mcp@1.17.0', `--browser-url=http://127.0.0.1:${relay.port}`, ALLOWED_MCP_ARGUMENT], {
       detached: true,
       stdio: ['pipe', 'pipe', 'pipe'],
     });

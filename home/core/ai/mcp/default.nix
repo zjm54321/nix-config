@@ -15,7 +15,7 @@ let
 
   chromeDevtoolsMcp = pkgs.writeShellApplication {
     name = "chrome-devtools-mcp";
-    runtimeInputs = [ pkgs.nodejs_24 ];
+    runtimeInputs = [ pkgs.nodejs ];
     text = ''
       exec node \
         ${lib.escapeShellArg edgeAiRelayScript} \
@@ -26,23 +26,16 @@ let
     '';
   };
 
-  codegraphWrapped = pkgs.writeShellApplication {
-    name = "codegraph";
-    runtimeInputs = [ pkgs.nodejs_24 ];
-    text = ''
-      exec node \
-        --liftoff-only \
-        --disable-warning=ExperimentalWarning \
-        "${pkgs.codegraph}/lib/codegraph/lib/dist/bin/codegraph.js" \
-        "$@"
-    '';
+  # CodeGraph 1.6.7 rejects Node 26. Use its own launcher with Node 24.
+  codegraph = pkgs.codegraph.override {
+    nodejs-slim = pkgs.nodejs-slim_24;
   };
 
   context7Mcp = pkgs.writeShellApplication {
     name = "context7-mcp";
     runtimeInputs = [ pkgs.bun ];
     text = ''
-      exec bun x --yes @upstash/context7-mcp "$@"
+      exec bun x --yes @upstash/context7-mcp@4.9.22 "$@"
     '';
   };
 in
@@ -54,7 +47,7 @@ in
 
     servers = {
       codegraph = {
-        command = lib.getExe codegraphWrapped;
+        command = lib.getExe codegraph;
         args = [
           "serve"
           "--mcp"
