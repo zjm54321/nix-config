@@ -1,9 +1,32 @@
 {
   inputs,
+  lib,
   pkgs,
   ...
 }:
 let
+  slimDefaults = builtins.fromJSON (
+    builtins.readFile "${inputs.opencode-qol}/kernel/defaults/oh-my-opencode-slim.json"
+  );
+  # Keep QOL's ordering, but resolve its fallback references against the gateway.
+  gatewayModel =
+    model:
+    if model.id == "openrouter/moonshotai/kimi-k3" then
+      model // { id = "openrouter/moonshotai/kimi-k3.1-pro"; }
+    else if
+      (model.id == "openrouter/deepseek/deepseek-v4.1-flash" && model.variant == "medium")
+      || (model.id == "openrouter/z-ai/glm-5.3-flash" && model.variant == "xhigh")
+    then
+      model // { variant = "high"; }
+    else
+      model;
+  lineups = presets: {
+    inherit (presets) default;
+    default_with_fallback = lib.mapAttrs (
+      _: role: if role ? model then role // { model = map gatewayModel role.model; } else role
+    ) presets.default_with_fallback;
+  };
+
   # Temporary upstream fix for Gemini effort variants after a provider package
   # override: keep Google GenerateContent, but rebuild its thinkingConfig fields.
   # https://github.com/anomalyco/opencode/issues/72091
@@ -33,7 +56,11 @@ in
       '';
     };
     settings = builtins.fromJSON (builtins.readFile ./opencode.json);
-    slim.settings.preset = "default";
+    slim.settings = {
+      preset = "default";
+      presets = lineups slimDefaults.presets;
+      council.presets = lineups slimDefaults.council.presets;
+    };
     billionContext.settings.network.throttle429Enabled = false;
   };
 }

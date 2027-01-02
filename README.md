@@ -72,14 +72,15 @@ module/core/      Shared Nix and user configuration
 module/wsl/       NixOS-WSL integration
 home/core/program/ Terminal program configuration
 home/core/agent-relay.nix Windows GPG/OpenSSH agent relays
-home/core/ai/agent/opencode/ OpenCode V2 and shared configuration
-home/core/ai/agent/opencode/plugins/ Nix-backed plugins and token resolver
-home/core/ai/agent/opencode/patches/ OpenCode CLI patches
-home/core/ai/agent/opencode1/ Isolated V1 configuration
+home/core/ai/agent/opencode/ Main OpenCode QOL settings and patches
+home/core/ai/agent/opencode1/ Isolated OpenCode profile from nixpkgs
 ```
 
-V2's `opencode.json` is the complete plugin list; `nix:` entries resolve to local
-Nix packages. V1 uses `plugins.json` and `tui.json`. Each version keeps its full
-slim configuration in its own `oh-my-opencode-slim.json`, without override layers.
+The main `opencode` command uses the pinned QOL package's plugin, skill and MCP
+defaults with local overrides. Both profiles use the gateway models and image
+settings in `home/core/ai/agent/opencode/opencode.json` and QOL's model
+assignments for shared roles. `opencode1` loads the same model filter as a
+server plugin, with its own permissions, plugins and XDG directories under
+`oc1`. Its terminal settings and plugins live in `opencode1/cli.json`.
 
 `flake.lock` is updated separately when input revisions change.

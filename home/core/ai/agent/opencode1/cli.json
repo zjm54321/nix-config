@@ -1,0 +1,7 @@
+{
+  "theme": { "name": "one-dark" },
+  "plugins": [
+    "oh-my-opencode-slim@3.0.11",
+    "opencode-plugin-session-token-summary@2.1.5"
+  ]
+}

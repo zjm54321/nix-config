@@ -23,12 +23,18 @@
         "gpt-6.1-terra",
         "gpt-6.2-sol",
         "gpt-6.3-astra",
+        "codex-auto-review",
         "gpt-image-2.5-flare",
         "gpt-image-2.5-sunburst"
       ],
       "models": {
+        "codex-auto-review": {
+          "name": "Codex Auto Review",
+          "cost": { "input": 0.2, "output": 1.2 }
+        },
         "gpt-image-2.5-flare": {
           "type": "image",
+          "cost": { "input": 5, "output": 30 },
           "capabilities": {
             "input": ["text", "image"],
             "output": ["image"]
@@ -57,6 +63,7 @@
         },
         "gpt-image-2.5-sunburst": {
           "type": "image",
+          "cost": { "input": 5, "output": 30 },
           "capabilities": {
             "input": ["text", "image"],
             "output": ["image"]
@@ -92,11 +99,44 @@
       },
       "whitelist": [
         "deepseek/deepseek-v4.1-flash",
-        "moonshotai/kimi-k3",
+        "moonshotai/kimi-k3.1-pro",
+        "moonshotai/kimi-k3.2-flash",
         "openai/gpt-oss-20b",
         "z-ai/glm-5.3",
-        "z-ai/glm-5.3-flash"
-      ]
+        "z-ai/glm-5.3-flash",
+        "z-ai/glm-5.4"
+      ],
+      "models": {
+        "deepseek/deepseek-v4.1-flash": {
+          "cost": { "input": 0.3, "output": 1.2 }
+        },
+        "moonshotai/kimi-k3.1-pro": {
+          "cost": { "input": 0.3, "output": 8 }
+        },
+        "moonshotai/kimi-k3.2-flash": {
+          "name": "Kimi K3.2 Flash",
+          "family": "kimi-flash",
+          "releaseDate": "2026-12-22",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image", "video"],
+            "output": ["text"],
+            "temperature": false,
+            "reasoning": {
+              "supported": true,
+              "effort": ["low", "medium", "high", "xhigh", "max"]
+            }
+          },
+          "limit": { "context": 1048576, "output": 1048576 },
+          "cost": { "input": 0.3, "output": 1.2 }
+        },
+        "z-ai/glm-5.3": {
+          "cost": { "input": 1.4, "output": 4.4 }
+        },
+        "z-ai/glm-5.3-flash": {
+          "cost": { "input": 0.07, "output": 0.25 }
+        }
+      }
     },
     "google": {
       "package": "@opencode/ai/providers/google",
@@ -104,80 +144,41 @@
         "baseURL": "{env:EEHUB_API_URL}",
         "apiKey": "{env:EEHUB_API_KEY}"
       },
-      "whitelist": ["gemini-4-hydrogen", "gemini-4-neon", "gemini-4-neon-cc-format", "gemini-4-carbon", "gemini-3.1-flash-image"],
+      "whitelist": [
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-4-carbon",
+        "gemini-helium",
+        "gemini-3.1-flash-image"
+      ],
       "models": {
-        "gemini-4-neon-cc-format": {
-          "modelID": "gemini-4-neon-cc-format",
-          "type": "chat",
-          "name": "Gemini 4 Neon CC Format",
-          "family": "gemini",
-          "package": "@opencode/ai/providers/anthropic",
+        "gemini-4-carbon": {
+          "cost": { "input": 2, "output": 10 },
           "capabilities": {
-            "tools": true,
-            "input": ["text", "image", "video", "audio", "pdf"],
-            "output": ["text"],
-            "temperature": true
-          },
-          "limit": {
-            "context": 1048576,
-            "output": 65536
-          },
-          "cost": [
-            {
-              "input": 3,
-              "output": 15,
-              "cache": {
-                "read": 0.15,
-                "write": 0
-              }
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high"] }
+          }
+        },
+        "gemini-4-hydrogen": {
+          "capabilities": {
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high", "xhigh"] }
+          }
+        },
+        "gemini-4-neon": {
+          "capabilities": {
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high", "xhigh"] }
+          }
+        },
+        "gemini-helium": {
+          "capabilities": {
+            "reasoning": {
+              "supported": true,
+              "effort": ["minimal", "low", "medium", "high", "xhigh"]
             }
-          ],
-          "releaseDate": "2026-11-18",
-          "variants": [
-            {
-              "id": "low",
-              "settings": {
-                "thinking": {
-                  "type": "adaptive",
-                  "display": "summarized"
-                },
-                "effort": "low"
-              }
-            },
-            {
-              "id": "medium",
-              "settings": {
-                "thinking": {
-                  "type": "adaptive",
-                  "display": "summarized"
-                },
-                "effort": "medium"
-              }
-            },
-            {
-              "id": "high",
-              "settings": {
-                "thinking": {
-                  "type": "adaptive",
-                  "display": "summarized"
-                },
-                "effort": "high"
-              }
-            },
-            {
-              "id": "xhigh",
-              "settings": {
-                "thinking": {
-                  "type": "adaptive",
-                  "display": "summarized"
-                },
-                "effort": "xhigh"
-              }
-            }
-          ]
+          }
         },
         "gemini-3.1-flash-image": {
           "type": "image",
+          "cost": { "input": 0.5, "output": 60 },
           "capabilities": {
             "input": ["text", "image"],
             "output": ["image"]

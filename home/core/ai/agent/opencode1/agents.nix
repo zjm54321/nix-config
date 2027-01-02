@@ -1,16 +1,9 @@
 {
-  build.disable = true;
-  title.model = "openai/gpt-6-luna";
+  build.disabled = true;
   summary.model = "openrouter/deepseek/deepseek-v4.1-flash";
-  explore = {
-    disable = true;
-  };
-  general = {
-    disable = true;
-  };
-  plan = {
-    disable = true;
-  };
+  explore.disabled = true;
+  general.disabled = true;
+  plan.disabled = true;
   council = {
     mode = "subagent";
     hidden = true;

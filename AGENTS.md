@@ -6,7 +6,7 @@
 
 - `flake.nix` / `flake.lock`：输入与输出。`module/ai/skill` 是本地 `path:` 子 Flake（输入名 `skills-catalog`），管理 agent skills。
 - `host/`：NixOS 主机配置。`module/`：共享的 NixOS 与 Home Manager 模块。`home/`：Home Manager 配置。
-- `home/core/ai/agent/opencode/`：OpenCode V2 配置（`opencode.json`、`oh-my-opencode-slim.json`、插件、providers，以及全局 `AGENTS.md` 模板）。`opencode1/` 是 V1 配置，部署到 `~/.config/oc1`。
+- `home/core/ai/agent/opencode/`：主实例配置，插件、技能和 MCP 默认值由 `opencode-qol` 提供。`opencode1/` 是使用 nixpkgs 中 OpenCode 的隔离实例，部署到 `~/.config/oc1`，终端配置为 `cli.json`。
 - `/etc/nixos/src` 是已部署系统生成的只读快照。只改这个仓库，不要改快照。
 
 ## 工作流程
